@@ -59,10 +59,12 @@ footer{text-align:center;color:#8293b1;padding:26px 12px;font-size:12px}
 </div>
 </main>
 <footer>Virtual Multimedia Laboratory · Prototipe pembelajaran interaktif. Materi ringkas untuk demonstrasi, dapat dikembangkan sesuai RPS.</footer>
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}
+</script>
 <script type="module">
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
 import {OrbitControls} from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/controls/OrbitControls.js';
-import {VRButton} from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/webxr/VRButton.js';
 const topics={
  image:{title:'Image Lab: Raster dan Vektor',desc:'Gambar raster tersusun dari piksel dan cocok untuk foto. Gambar vektor tersusun dari jalur matematis sehingga dapat diperbesar tanpa kehilangan ketajaman.',fact:'Eksplorasi: putar kubus piksel dan bentuk vektor; ubah skala untuk membandingkan representasi.',q:'Apa perbedaan utama gambar raster dan vektor?',opts:['Raster tersusun dari piksel, vektor dari jalur matematis','Raster selalu lebih kecil ukurannya','Vektor hanya dapat menyimpan foto','Keduanya selalu tersusun dari piksel'],a:0,why:'Raster terdiri atas piksel; vektor menggunakan bentuk/jalur matematis yang dapat diskalakan.'},
  text:{title:'Text Lab: Tipografi',desc:'Tipografi mengatur bentuk, ukuran, ketebalan, jarak, dan susunan huruf agar informasi mudah dibaca serta memiliki hierarki visual.',fact:'Eksplorasi: amati bentuk huruf 3D dan ubah skalanya.',q:'Apa tujuan utama hierarki tipografi?',opts:['Membuat semua teks berukuran sama','Mengarahkan perhatian dan membantu pembaca memahami prioritas informasi','Menghilangkan ruang kosong','Mengganti fungsi gambar'],a:1,why:'Hierarki membantu pembaca mengenali informasi utama, pendukung, dan detail.'},
